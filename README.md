@@ -76,9 +76,9 @@ Desarrollar distintos casos de prueba (test) para demostrar que todo funciona co
 
 #### **Métodos**
 - comer
-- correr
+- correr x
 - velocidadMaxima
-- energia
+- energia x
 - estaFeliz
 - cazar
 - peso
