@@ -35,9 +35,13 @@ object jerry {
 
 object nibbles {
     const peso = 35
+
 }
 
 object perez {
+    cons peso = 22
+
+    method peso() = peso
 
 }
 
