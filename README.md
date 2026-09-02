@@ -75,11 +75,11 @@ Desarrollar distintos casos de prueba (test) para demostrar que todo funciona co
 - nibbles
 
 #### **Métodos**
-- comer
+- comer x
 - correr x
 - velocidadMaxima
 - energia x
-- estaFeliz
+- estaFeliz x
 - cazar
-- peso
-- cumplirAnios
+- peso x
+- cumplirAnios x

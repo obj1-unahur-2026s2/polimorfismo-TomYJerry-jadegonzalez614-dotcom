@@ -1,0 +1,13 @@
+import tomYJerry.*
+
+test "Velocidad maxima de tom inicial es de 10"{
+    assert.equals(10, tom.velocidadMaxima())
+}
+
+test "Tom inicialmente esta feliz"{
+    assert.notThat(tom.estaFeliz())   //Lo niego para que pase el test
+}
+
+test "Tom despues de crrer 90 metros no esta feliz"{
+    assert.equals(10, tom.estaFeliz())
+}

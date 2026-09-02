@@ -1,7 +1,6 @@
 object tom {
     var energia = 50.0
 
-
     method correr(metros) {
         energia -= metros/2
     }
@@ -12,7 +11,16 @@ object tom {
 
     method estaFeliz() = energia > 50
 
+    method energiaParaCorrer(distancia) = distancia/2
 
+    method puedeCazar(distancia) = self.energiaParaCorrer(distancia) < energia
+
+    method cazar(raton, distancia){
+        if(self.puedeCazar(distancia)){
+            self.correr(distancia)
+            self.comer(raton)
+        }
+    }
 }
 
 object jerry {
@@ -20,6 +28,9 @@ object jerry {
 
     method peso() = edad * 20
 
+    method cumplirAnios(anios){
+        edad += anios
+    }
 }
 
 object nibbles {
