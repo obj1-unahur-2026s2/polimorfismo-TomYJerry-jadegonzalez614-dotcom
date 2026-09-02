@@ -8,6 +8,39 @@ test "Tom inicialmente esta feliz"{
     assert.notThat(tom.estaFeliz())   //Lo niego para que pase el test
 }
 
-test "Tom despues de crrer 90 metros no esta feliz"{
-    assert.equals(10, tom.estaFeliz())
+test "Tom despues de correr 90 metros no esta feliz"{
+    tom.correr(90)
+    assert.notThat(tom.estaFeliz())
 }
+
+test "Tom pierde energia al correr"{
+    tom.correr(20)
+    assert.equals(40.0, tom.energia())
+}
+
+test "Tom se come a Nibbles eso lo hace feliz"{
+    tom.comer(nibbles)
+    assert.that(tom.estaFeliz())
+}
+
+test "Tom caza a jerry a una distancia de 50 metros"{
+    tom.cazar(jerry, 50)
+    assert.equals(77, tom.energia())
+}
+
+test "Tom caza a jerry a una distancia de 100 metros"{
+    tom.cazar(jerry, 100)
+    assert.equals(52, tom.energia())
+}
+
+test "Tom se come a los tres ratones"{
+    tom.cazar(jerry, 100)
+    tom.cazar(nibbles, 0)
+    tom.cazar(perez, 0)
+    assert.equals(133, tom.energia())
+}
+
+test "Tom no caza si no tiene energía suficiente para la distancia" {
+    tom.cazar(nibbles, 120) 
+    assert.equals(50.0, tom.energia()) 
+  }
